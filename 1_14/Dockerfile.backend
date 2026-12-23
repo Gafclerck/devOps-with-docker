@@ -1,1 +1,13 @@
-# use here COPY 1_13 .
+FROM golang:tip-alpine3.25
+
+WORKDIR /usr/src/app
+
+COPY 1_13/* .
+
+RUN go build
+
+EXPOSE 8080
+
+ENV PORT=8080 REQUEST_HOST=localhost:5001
+
+CMD ["./server"]
