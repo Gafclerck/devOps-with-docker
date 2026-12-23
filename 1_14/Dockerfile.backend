@@ -2,7 +2,7 @@ FROM golang:tip-alpine3.25
 
 WORKDIR /usr/src/app
 
-COPY 1_13/* .
+COPY 1_13 .
 
 RUN go build
 

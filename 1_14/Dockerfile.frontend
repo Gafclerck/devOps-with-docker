@@ -12,7 +12,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certifi
 RUN npm install -g serve
 
 
-COPY 1_12/* .
+COPY 1_12 .
 
 RUN npm ci
 
