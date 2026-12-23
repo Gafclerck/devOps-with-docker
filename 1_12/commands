@@ -1,0 +1,2 @@
+docker build -t react-front .
+docker run -d -p 5001:5001 react-front
