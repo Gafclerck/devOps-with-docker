@@ -6,15 +6,15 @@ This project is created to help learn docker configurations for backend projects
 
 Install [golang](https://golang.org/doc/install) 1.16
 
-# Build project #
+# Build project
 
 Run `go build`. It will generate a binary named "server"
 
-# Test project #
+# Test project
 
 Run tests with `go test ./...`.
 
-# Execute project #
+# Execute project
 
 Execute the file e.g. `./server`.
 
