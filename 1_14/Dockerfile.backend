@@ -8,6 +8,6 @@ RUN go build
 
 EXPOSE 8080
 
-ENV PORT=8080 REQUEST_ORIGIN=localhost:5001
+ENV PORT=8080 REQUEST_ORIGIN=http://localhost:5001/
 
 CMD ["./server"]
