@@ -1,0 +1,9 @@
+https://devops-flask-app-latest-nxoh.onrender.com/
+
+I deployed the containerized Flask application from Exercise 1.15 (`clerck123/devops-flask-app:latest`) to the cloud using Render's free web service tier.
+
+What I did:
+- Packaged the lightweight Flask app with Gunicorn listening on `0.0.0.0:5000` and exposed a `/health` endpoint returning HTTP 200.
+- Built and pushed the `linux/amd64` Docker image to Docker Hub (`clerck123/devops-flask-app:latest`).
+- Created a free Render Web Service using the existing public Docker Hub image, set `PORT=5000` in the environment variables so Render routes traffic to Gunicorn, and configured `/health` as the health check path.
+- Verified that both the root page and `/health` respond cleanly over HTTPS.
